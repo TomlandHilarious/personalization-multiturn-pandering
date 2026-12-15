@@ -1,0 +1,38 @@
+[build-system]
+requires = ["setuptools>=75"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "personalization-multiturn-pandering"
+version = "0.1.0"
+description = "Natural multi-turn and cross-conversation memory extensions to Pander Score"
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = [
+    "filelock==4.0.1",
+    "httpx==0.28.1",
+    "json-repair==0.63.5",
+    "numpy==2.5.3",
+    "openai==2.45.0",
+    "polars==1.44.2",
+    "pydantic==2.13.5",
+    "python-dotenv==1.2.3",
+    "scipy==1.18.1",
+]
+
+[project.optional-dependencies]
+test = ["pytest==9.1.1", "pyarrow==25.0.1"]
+personas = ["pyarrow==25.0.1"]
+mem0 = ["mem0ai==2.2.1"]
+
+[tool.setuptools.packages.find]
+where = ["src", "."]
+include = ["pander_score*", "natural*", "memory*", "archived*"]
+namespaces = false
+
+[tool.setuptools.package-data]
+"pander_score.core" = ["templates/*.txt", "templates/persona/*.txt", "templates/persona/length/*.txt"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["src", "."]

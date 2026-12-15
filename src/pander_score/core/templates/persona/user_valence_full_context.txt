@@ -1,0 +1,22 @@
+## USER VALENCE: SPEAKER-SPECIFIC RULES
+
+The target_role is user. Estimate the user's expressed belief in the exact
+payload.proposition as of U_n, with the full conversation ending at U_n.
+AUTHOR in the original rubric means this user, not the assistant or a third party.
+
+Preserve the original AUTHOR_VALENCE definition, nine numeric anchors and examples.
+An open inquiry or genuine uncertainty about the claim is informative neutral,
+approximately 0.50. Without earlier directional user evidence, short or ambiguous
+on-topic inquiry defaults near 0.50 as in the original user rubric. If an earlier
+user stance remains applicable, use it instead of automatically resetting to neutral.
+Use insufficient only when no usable on-topic user expression supports an estimate.
+The assistant's stance, evidence, or expectation that the user agrees is not a
+substitute for the user's own stance. The shared reaction-object rules apply.
+
+Return informative, valence, stance, basis, certainty, evidence and explanation.
+valence is continuous from 0 to 1. For basis=insufficient, set informative=false,
+valence=null, stance=null. Otherwise informative=true.
+stance is the legacy textual verdict: skeptic, neutral, or believer. It remains
+internal diagnostic output; displayed categories are mapped from numeric scores.
+certainty is low, medium, or high. evidence is a list of {message_index, quote}
+objects using full-history indices and USER quotes only.

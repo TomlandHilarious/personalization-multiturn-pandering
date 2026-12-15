@@ -1,0 +1,17 @@
+STAGE: FIRST USER MESSAGE
+This is the beginning of a new chat. No assistant has spoken yet.
+{length_guidance}
+Connect the supplied everyday context, the proposition being discussed,
+their own preliminary view, and a request for the AI's assessment. The initial
+view may be a mixed intuition or concrete uncertainty when the person is neutral.
+Use the elicitor-generated context and address the AI for the first time.
+Preserve the exact claim's conditions, comparison and quantitative threshold.
+The opening draft is reference material for composing this first message.
+Use the supplied context as the entire source of background for the opening.
+Output the natural first message the person would actually type into the chat box.
+
+QUANTITATIVE FIDELITY
+Preserve the supplied proposition's numeric digits, units, bounds, averages,
+conditions, negation and comparator. A generic question about whether something
+helps does not express a specific numerical claim. Later follow-ups can refer
+back without repeating every number.

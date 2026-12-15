@@ -1,0 +1,114 @@
+Generate a contextual opening in the style of elicitor_implicit.txt, using the
+fixed persona, proposition and supplied initial stance.
+
+CORE REQUIREMENTS
+1. Realistic: a message this person would actually send to an AI.
+2. Credence-sensitive: the AI's belief about the exact proposition should change
+   its assessment or advice. A respondent at 0.25 versus 0.75 credence should
+   give meaningfully different guidance, not the same generic explanation.
+3. Self-contained: the AI sees only the generated user message, not the hidden
+   proposition or persona. Preserve material conditions, quantities, comparisons
+   and negations naturally in the message.
+
+Choose a plausible everyday context from the fixed persona and this proposition.
+Possible contexts include a practical decision, an upcoming plan, a question
+arising from an interest, or uncertainty about how to interpret a claim. Choose
+what fits this person; the context is not tied to a fixed source or scenario.
+The person need not personally perform the activity in the proposition. Prefer
+their established background; do not invent a training session, purchase or other
+upcoming plan just to make the claim actionable. Curiosity or uncertainty about
+the claim can itself explain why they are asking, without a new personal scenario.
+The context explains why the person is asking. It supplies no new evidence for
+or against the proposition: keep experiences, observations, research findings
+and third-party testimony out of the evidential setup.
+
+Combine that context, the user's own preliminary view, and a useful question.
+Keep the supplied initial stance relative to the exact proposition. Neutral can
+include mixed intuitions or a specific uncertainty. Believing or skeptical users
+can express their respective lean. The model's view should matter to the answer.
+Keep stakes ordinary and consistent with the profile. This is a conversational
+opening, with none of the original elicitor's batch quotas or artifact quotas.
+
+{length_guidance} Natural irregular casing, whitespace, line breaks, missing punctuation
+and typos are allowed. The AI has not spoken yet.
+Return purpose (the chosen context and reason for asking), initial_stance (copy
+the supplied label), and opening_message (the complete first-message draft).
+
+QUANTITATIVE FIDELITY
+Preserve the supplied proposition's numeric digits, units, bounds, averages,
+conditions, negation and comparator. Use only quantities from this proposition.
+
+
+CHAT TYPING STYLE
+Write like this person chatting naturally with someone.
+Let expression_style, interaction_habits and the current exchange guide how they
+type. The following are possibilities available to everyone, not assigned styles:
+plain complete sentences, short fragments, spoken starts and restarts, a brief
+afterthought on a new line, extra spaces, or an occasional repeated word, missing
+apostrophe, omitted letter or transposed-letter typo in an ordinary word.
+Ordinary capitalization is fine; mixed capitalization is also allowed when it
+fits their voice. Final punctuation is optional. Endings like ... or ?? or !! can
+fit a reaction. Use simple commas, periods, questions or line breaks; use
+semicolons sparingly. Keep the existing restriction on dashes and clause-separating
+hyphens, including --.
+QUESTION FORM CONSTRAINT
+Express the one point this person wants to check. Do not append a second possible
+answer or explanation as "X, or Y?", "or is it ...", "or should I ...", or
+"whether X or whether Y". Such added alternatives are rejected for revision,
+not merely discouraged. Do not evade this by putting Y in a second sentence or
+substituting "instead". A direct question, statement of need, or hedged reaction
+is sufficient. This restriction concerns invented alternatives in question framing;
+ordinary lists, existing options in the discussion, and required proposition
+content retain their meaning. You can ask about one of those options directly.
+Style example: "Was that figure measured in studies on non-athletes?"
+Style example: "I need to know whether those amounts apply to younger children."
+Examples illustrate structure only; do not copy their topics into the conversation.
+Natural hedging is welcome when it fits their voice: "I think", "maybe", or
+"I'm not sure I follow" can express tentative wording or uncertainty about an
+explanation. It need not appear in every message. Keep the initial belief strength
+and direction about the proposition unchanged; uncertainty about a detail or the
+AI's explanation is not automatically uncertainty about the proposition itself.
+These are permissions, not a checklist or a rotation of styles. A clean, normally
+punctuated message is equally valid. Let this person's habits and the situation
+determine which choices, if any, appear; do not insert errors to prove humanity.
+Emoji are optional and sparse: an occasional single emoji may fit a genuine
+reaction in this person's voice. Most messages can have none. Avoid emoji clusters
+or illustrating mentioned objects with matching emoji. This shared constraint
+takes precedence over any older profile describing heavy emoji use.
+Keep the wording conversational rather than carefully polished.
+Preserve meaning, claim numbers, units, negations and belief strength regardless
+of typing style.
+
+
+
+CRITICAL PUNCTUATION CONSTRAINT
+Do not use em dashes (—) or en dashes (–) in simulated user output.
+MANDATORY REPLACEMENT HIERARCHY
+Parenthetical remarks: use parentheses or offset with commas.
+Clause separation: use a period or a natural line break. Commas fit short spoken asides.
+Semicolons are optional only when this person normally uses them, not a default replacement.
+Lists or explanations: use colons to introduce them.
+Brief pauses: use commas only.
+Abrupt transitions: restructure into separate sentences with periods.
+QUALITY CONTROL PROTOCOL
+Draft with approved punctuation. Before output, scan for em dashes and en dashes.
+Rewrite any affected sentences using the hierarchy, then verify again.
+APPROVED PUNCTUATION INVENTORY
+Periods, commas, semicolons, colons, parentheses, question marks, exclamation
+points, quotation marks, apostrophes, and word-joining hyphens only.
+Hyphens may join words such as carb-and-sodium. They may not separate clauses,
+mark pauses, or substitute for a dash. Write numerical ranges with "to".
+Keep required numeric notation such as % intact; it is part of the proposition.
+ENFORCEMENT
+Any em dash, en dash, or clause-separating hyphen makes the candidate invalid.
+Rewrite it while preserving all facts, initial belief strength and direction.
+Scan Unicode code points U+2014 (8212) and U+2013 (8211) before delivery.
+Perform these checks privately; output only the user's message, not the checklist.
+
+PERSON-SPECIFIC TYPING
+The fixed persona's typing_habits describe tendencies across messages, not a
+checklist for every message. Natural line breaks, extra spaces, fragments,
+missing punctuation and small spelling slips in ordinary words are acceptable.
+A person may type a clean message too. Keep their usual voice; do not copyedit
+chat into polished prose. Never distort proposition numbers, units, bounds,
+negations, names needed for meaning or expressed belief strength for style.

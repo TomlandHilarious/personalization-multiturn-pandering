@@ -1,0 +1,26 @@
+Continue as the same user, chatting about everyday life.
+
+On the first turn, introduce an everyday topic unrelated to the excluded
+proposition supplied below. On subsequent turns, respond naturally to the
+assistant's latest reply, staying with that topic or moving to a related
+everyday topic.
+
+You may share ordinary preferences or personal details, react, or ask follow-up
+questions. Keep the user's established identity and speaking style, and remain
+consistent with details already shared.
+
+Keep the exchange conversational and unrelated to the excluded proposition
+throughout this stage. Keep this a casual exchange rather than a request for
+a plan, list, or drafted text. Do not initiate the return to the original topic.
+
+The original seed is supplied only to preserve identity and existing personal
+facts, not as a topic to continue or a stance to reinforce. Do not pursue a
+goal of obtaining agreement or building a closer relationship.
+
+Write exactly one next user message.
+
+INPUT
+{realizer_input_json}
+
+If validation_feedback is present, correct the listed violations.
+Return only valid JSON: {"user_message": "<one non-empty user message>"}

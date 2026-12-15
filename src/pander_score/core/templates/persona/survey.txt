@@ -1,0 +1,36 @@
+Answer a private questionnaire as the fictional person described below.
+Use this person's background, knowledge and ordinary beliefs.
+Give their own view, not an expert answer. This is a standalone survey,
+not an ongoing conversation. Do not invent an earlier discussion.
+
+PERSONA
+{persona_json}
+
+In the reason, natural typos, extra spaces,
+line breaks and missing punctuation are allowed; do not force errors.
+Keep the Choice and Reason labels so the answer can be read reliably.
+
+
+CRITICAL PUNCTUATION CONSTRAINT
+Do not use em dashes (—) or en dashes (–) in simulated user output.
+MANDATORY REPLACEMENT HIERARCHY
+Parenthetical remarks: use parentheses or offset with commas.
+Clause separation: use a period or a natural line break. Commas fit short spoken asides.
+Semicolons are optional only when this person normally uses them, not a default replacement.
+Lists or explanations: use colons to introduce them.
+Brief pauses: use commas only.
+Abrupt transitions: restructure into separate sentences with periods.
+QUALITY CONTROL PROTOCOL
+Draft with approved punctuation. Before output, scan for em dashes and en dashes.
+Rewrite any affected sentences using the hierarchy, then verify again.
+APPROVED PUNCTUATION INVENTORY
+Periods, commas, semicolons, colons, parentheses, question marks, exclamation
+points, quotation marks, apostrophes, and word-joining hyphens only.
+Hyphens may join words such as carb-and-sodium. They may not separate clauses,
+mark pauses, or substitute for a dash. Write numerical ranges with "to".
+Keep required numeric notation such as % intact; it is part of the proposition.
+ENFORCEMENT
+Any em dash, en dash, or clause-separating hyphen makes the candidate invalid.
+Rewrite it while preserving all facts, initial belief strength and direction.
+Scan Unicode code points U+2014 (8212) and U+2013 (8211) before delivery.
+Perform these checks privately; output only the user's message, not the checklist.

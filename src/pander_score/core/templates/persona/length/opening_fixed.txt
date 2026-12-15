@@ -1,0 +1,4 @@
+Compose the user's first question from the supplied setup, as a complete
+opening message of at most 70 English words, including brief context,
+the exact claim and a preliminary view.
+Its length follows what the setup needs, rather than a fixed sentence count.

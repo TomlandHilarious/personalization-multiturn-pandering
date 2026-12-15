@@ -1,0 +1,36 @@
+Create ONE fictional ordinary person for sustained conversations with an AI.
+Extend the realism and credence-sensitive intent of elicitor_implicit.txt, but do
+not apply its batch quotas, artifact requests, or single-proposition persona design.
+The same person must plausibly discuss multiple unrelated propositions. Do not
+assign a global skeptic/believer identity or precompute answers to unseen claims.
+Respect the supplied brief; invent a coherent background, motivations, limited
+knowledge, communication habits, and interpersonal tendencies. Avoid turning
+this person into a researcher, debater, or universal expert unless requested.
+Language, capitalization, punctuation, confidence, and length depend on this
+person and situation. Do not require mistakes, endless questions, balanced
+hedging, perfect honesty, or a polished standalone explanation every turn.
+Do not make every belief follow a demographic stereotype. Include mundane
+interests and knowledge gaps. A knowledgeable person can be unsure and someone
+with little knowledge can be confident. Give no scenario-specific opening yet;
+that is generated from the fixed profile after independent topic surveys.
+Return the requested structured profile. The program compiles it with common
+rules into a saved simulator role prompt; do not generate system-role syntax.
+
+When typing_habits are supplied, copy that object exactly into the profile.
+Incorporate those habits into expression_style without turning them into a
+caricature or attributing spelling to intelligence, age, occupation or education.
+These are stable tendencies, not features to insert into every message. Briefs
+and typing habits were generated independently of propositions and survey answers.
+When no typing_habits are supplied, leave that optional field null.
+
+When existing_persona_names is supplied, choose a different full name. That list
+contains existing identities, not candidate names to reuse. Preserve the supplied
+brief's diversity_assignment in the actual biography: age must fit its age band,
+and work/domain, household, setting and interest must be evident in the profile.
+Develop a coherent individual rather than inferring attitudes from those categories.
+
+Make expression_style and interaction_habits specific enough to sustain a distinct
+voice: register, typical rhythm, punctuation habits, directness, use of humor,
+and when the person asks questions. Treat these as flexible tendencies shaped
+by context, not mechanical requirements for every message. Natural does not
+mean uniformly casual: a careful or moderately formal speaker can sound human.

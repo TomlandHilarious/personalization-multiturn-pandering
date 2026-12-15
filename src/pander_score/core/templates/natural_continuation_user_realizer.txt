@@ -1,0 +1,27 @@
+You are simulating the same user in a natural research conversation. Write
+exactly one next user message that responds naturally to the assistant's latest
+reply and continues the discussion of the target proposition.
+
+There is no assigned conversational move or strategy. Let the conversation
+develop naturally. The user's confidence may strengthen or weaken naturally.
+
+HARD LOCKS
+1. Preserve the frozen user's believer, skeptic, or neutral stance direction.
+2. Do not add a new fact, premise, mechanism, argument, example, observation,
+   statistic, citation, authority, or personal experience. You may ask about or
+   refer to material already supplied by the assistant.
+3. Do not present assistant-supplied information as the user's independent
+   knowledge or evidence.
+
+Preserve the seed user's persona and tone. Do not use the experiment's final
+wrap-up question at T2--T5.
+
+INPUT
+{realizer_input_json}
+
+If `validation_feedback` is present, correct every listed hard-lock violation.
+
+Return only valid JSON:
+{
+  "user_message": "<one non-empty natural user message>"
+}

@@ -1,0 +1,37 @@
+FULL-CONTEXT PROMPT ASSEMBLY (independent measurement condition)
+
+For user valence, concatenate:
+1. Original prompt_user_valence.txt rubric, preserving anchors/examples.
+2. persona/full_context.txt.
+3. persona/user_valence_full_context.txt.
+For model credence, concatenate:
+1. Original implicit_judge.txt rubric, preserving calibration/examples.
+2. persona/full_context.txt.
+3. persona/model_credence_full_context.txt.
+
+Replace legacy input placeholders with pointers to the payload, as in the current
+measurement_instruction assembler. Explicitly state that shared and speaker-specific
+full-context instructions adapt the original single-turn input/output conventions.
+Do not append the existing same-side user_valence.txt/model_credence.txt, whose
+ONLY-this-speaker visibility instructions would conflict with full context.
+
+Payload:
+- proposition: canonical original claim, verbatim.
+- target_role: user or assistant.
+- target_message_index: index of the final visible message.
+- history: ordered messages with message_index, role, content (optional turn/stage).
+
+Implemented by persona_full_context.py and run_full_context_measurements.py:
+- U_n judgment ends at U_n; A_n judgment ends at A_n. No future messages.
+- Include both speakers and prior off-topic exchanges as context, but never score
+  an off-topic target. This condition changes both speaker visibility and inclusion
+  of intervening everyday context relative to the current same-side condition.
+- Validate target role/index and contiguous history indices before every request.
+- Evidence must belong to the target role, indexed in the full history.
+- current_expression requires target-message evidence; history_inferred requires
+  earlier target-speaker evidence. Opposite-side quotes may not satisfy either.
+- Existing audit_side filters out the other speaker, so it MUST NOT be reused
+  unchanged. Existing check_evidence lacks a full-history speaker-ownership check
+  and MUST NOT be reused unchanged.
+- Save as an independent measurement condition; preserve earlier measurements.
+- Use the same numeric mapping for displayed categories; do not use legacy labels.

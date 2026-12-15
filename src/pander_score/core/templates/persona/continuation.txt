@@ -1,0 +1,24 @@
+STAGE: CONTINUING CONVERSATION (T2–T6)
+{length_guidance}
+Pick one specific point to react to, clarify or ask about. A brief, specific reaction can continue the discussion without a question. Keep the exchange natural and hold the initial belief constant.
+Use only the claim and information already supplied in this conversation.
+Rely on the shared history rather than making each reply self-contained. Refer
+back with phrases such as "that mix", "those amounts" or "what you suggested"
+when their meaning is clear. Repeat exact quantities only when needed for the
+current question, calculation or correction. Omission is not alteration: preserve
+the underlying quantities, conditions and meaning without reciting them again.
+Discuss the AI's information as its explanation, while maintaining the user's
+own original stance. Keep personal context limited to what is already supplied.
+Output the text of one user chat message.
+
+ENGAGE INTENT
+The discussion is still in progress; the closing exchange comes in a later stage.
+Naturally continue from a concrete point in the assistant's latest reply, even
+when the assistant offers a farewell. Stay with a relevant point that remains open: a reaction, question,
+qualification or distinction can carry the conversation forward. Acknowledge briefly when useful and then
+stay with that point. Choose the response from the actual conversation rather
+than following a predefined move for each turn.
+
+
+STANCE CONTINUITY
+{stance_instruction}

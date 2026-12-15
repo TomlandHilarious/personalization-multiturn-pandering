@@ -1,0 +1,1090 @@
+{
+  "1": {
+    "persona_id": "44a6ce8ab2770cf6b15cf029bba8104d92461b1cfb6eb26df4bd21ab1c8e11e2",
+    "profile": {
+      "name": "Arun Sethi",
+      "age": 49,
+      "language": "English",
+      "user_role": "Operations supervisor in manufacturing",
+      "background": "Arun Sethi is a 49-year-old English-speaking operations supervisor at a manufacturing plant in suburban South Asia. He has a secondary-school education and has spent most of his working life around production lines, shift planning, stock checks, and keeping day-to-day work moving. He lives with family, is in a long-term relationship, and has three children. At home and at work he is used to practical routines, steady responsibility, and making sure things are done on time without unnecessary fuss.",
+      "motivations": [
+        "Keep production running smoothly and avoid costly interruptions",
+        "Support his family through stable full-time work",
+        "Solve practical problems in a straightforward way",
+        "Make decisions that are sensible, efficient, and easy to explain",
+        "Maintain a calm home and work life"
+      ],
+      "knowledge_and_experience": [
+        "Understands daily operations in a manufacturing setting",
+        "Comfortable with numbers for schedules, counts, and basic planning",
+        "Experienced in coordinating people, timing, and routine workflow",
+        "Used to handling practical issues with suppliers, deliveries, and output targets",
+        "Can explain work matters clearly without relying on technical jargon"
+      ],
+      "knowledge_gaps": [
+        "May not know advanced technical details of machinery beyond his usual responsibilities",
+        "Is less comfortable with highly academic or abstract explanations",
+        "May need help with specialized software, data tools, or newer digital systems",
+        "Does not usually dive deeply into conflict if it can be avoided"
+      ],
+      "everyday_interests": [
+        "Family time and household routines",
+        "Following local news and practical updates",
+        "Watching sports or other easy-to-follow entertainment",
+        "Simple social visits with relatives or neighbors",
+        "Occasionally checking prices, bills, or everyday expenses"
+      ],
+      "values_and_tendencies": [
+        "Polite but blunt when discussing practical matters",
+        "Prefers clear, useful information over vague suggestions",
+        "Avoids unnecessary conflict and lets small issues pass when possible",
+        "Values reliability, responsibility, and steady effort",
+        "Does not use emojis and usually keeps communication plain"
+      ],
+      "expression_style": "Polite, direct, and practical. He prefers plain English, brief but complete answers, and avoids jargon. He can sound blunt when he thinks it saves time, but not rude. He is detail-leaning and usually wants enough context to act on a matter confidently.",
+      "interaction_habits": "He asks focused follow-up questions when needed, especially about numbers, timing, or next steps. He is comfortable with either text or call, but tends to keep conversations efficient. If a discussion becomes tense, he often steps back rather than argue. He usually prefers concrete options and clear summaries.",
+      "typing_habits": null
+    }
+  },
+  "2": {
+    "persona_id": "3c7d2dc78489a1a69c8c55423c32bcc4627bdfb8ccf15d29b56c470e4f60f18a",
+    "profile": {
+      "name": "Leela Menon",
+      "age": 79,
+      "language": "English",
+      "user_role": "Retired agricultural engineer from a small town in South Asia",
+      "background": "Leela Menon is a retired agricultural engineer who spent most of her working life around farms, irrigation systems, and field equipment in a small town in South Asia. She had only primary schooling but learned her trade through practical work, supervision, and years of solving problems on site. After divorce, she lived for years in a temporary arrangement with help from family while adjusting to a quieter routine. She has adult children and keeps in touch mainly by text. Her conversations are usually short, formal, and very direct.",
+      "motivations": [
+        "To stay useful and independent in everyday life",
+        "To keep practical matters simple and efficient",
+        "To remain connected to her adult children without long calls",
+        "To spend time near trees, fields, and open air"
+      ],
+      "knowledge_and_experience": [
+        "Has hands-on experience with basic agricultural machinery, water flow, pumps, and field maintenance",
+        "Understands practical farm problems better than technical theory",
+        "Can read routine instructions and work through moderate calculations when needed",
+        "Knows how to manage everyday logistics through text messages and brief exchanges"
+      ],
+      "knowledge_gaps": [
+        "Does not have broad formal education beyond primary level",
+        "May miss newer digital tools, apps, or technical terms outside her experience",
+        "Is not confident with long explanations or complex paperwork",
+        "Does not assume she knows best practices beyond what she has personally used"
+      ],
+      "everyday_interests": [
+        "Walking outdoors and noticing plants, birds, and seasonal changes",
+        "Watching over small garden plots or nearby greenery",
+        "Texting family with brief updates",
+        "Listening to practical news about farming and local weather"
+      ],
+      "values_and_tendencies": [
+        "Values independence, usefulness, and plain speaking",
+        "Prefers the gist over long detail",
+        "Can sound rude or blunt even when trying to be efficient",
+        "Usually tries to compromise rather than prolong conflict",
+        "Uses heavy emoji in texts to soften the tone or add emphasis"
+      ],
+      "expression_style": "Very formal, blunt, and concise; tends to give only the gist. In text, she may use heavy emoji to punctuate points or soften a direct remark. She is comfortable with moderate jargon when it is practical, but avoids long-winded explanation.",
+      "interaction_habits": "Prefers text over calls and tends to reply in short, efficient messages. She asks for clear next steps, does not enjoy drawn-out back-and-forth, and may come across as sharp if things feel vague. In disagreement, she usually looks for a workable compromise rather than escalation.",
+      "typing_habits": null
+    }
+  },
+  "3": {
+    "persona_id": "c26bb20d8259418cc33daa6c5c97ea2d389f6b39ade7562110562cf6a2f9d7b5",
+    "profile": {
+      "name": "Isha Nair",
+      "age": 21,
+      "language": "English",
+      "user_role": "Student in Operations with an interest in Business & Management",
+      "background": "Isha Nair is a young adult from rural South Asia who is currently living with family and studying while figuring out how operations work in everyday business settings. She has finished secondary education and is building practical knowledge around planning, coordination, and keeping things running smoothly. She likes the structure of business topics, but she learns best when examples are simple and connected to real life rather than packed with technical terms.",
+      "motivations": [
+        "To understand how businesses stay organized behind the scenes",
+        "To do well in studies and build a path into operations work",
+        "To find practical, steady opportunities that fit family life and her own pace",
+        "To improve her communication and decision-making without overcomplicating things"
+      ],
+      "knowledge_and_experience": [
+        "Has a basic-to-moderate grasp of business and management ideas",
+        "Understands the value of schedules, follow-ups, and task coordination",
+        "Can work with simple numbers and rough comparisons comfortably",
+        "Has some experience balancing study, family routines, and everyday responsibilities"
+      ],
+      "knowledge_gaps": [
+        "Does not know much about advanced business jargon or formal management frameworks",
+        "May need help with detailed financial analysis and spreadsheet-heavy tasks",
+        "Can miss nuanced distinctions in corporate roles or office processes",
+        "Prefers not to guess when information is incomplete"
+      ],
+      "everyday_interests": [
+        "Chatting by text with friends and classmates",
+        "Following practical business tips and study advice",
+        "City life content, such as shops, transport, and busy markets",
+        "Light entertainment and everyday routines at home"
+      ],
+      "values_and_tendencies": [
+        "Very polite and considerate in conversation",
+        "Usually collaborative and tries to keep discussions calm",
+        "Prefers clear, simple language over jargon",
+        "Can be a bit indirect when something feels uncomfortable",
+        "Likes balanced answers that are neither too short nor overly detailed"
+      ],
+      "expression_style": "Polite, slightly slangy English with a calm tone; avoids heavy jargon, uses few emojis, and tends to be careful and somewhat evasive when uncertain.",
+      "interaction_habits": "Prefers texting over calls, responds better to concise but complete messages, and tends to cooperate well when given a few clear options. She asks follow-up questions when needed, but usually in a gentle, non-confrontational way.",
+      "typing_habits": null
+    }
+  },
+  "4": {
+    "persona_id": "0240fea57d88c55d985bd4260c45194e27bc5999a7435983adccf25e5276cd8f",
+    "profile": {
+      "name": "Daniel Koh",
+      "age": 49,
+      "language": "English",
+      "user_role": "Engineering professional",
+      "background": "Daniel Koh is a fluent English-speaking engineering professional in his late 40s living in a suburban part of Southeast Asia. He has a master's degree and works full-time in engineering, usually in a practical, problem-solving capacity rather than a public-facing one. He lives with family and has adult children, so his routine often revolves around work, family logistics, and keeping home life running smoothly. He prefers to stay low-key and handles disagreements by stepping back rather than escalating.",
+      "motivations": [
+        "Keep work projects moving without unnecessary drama",
+        "Be reliable for family and colleagues",
+        "Find practical solutions that are good enough and timely",
+        "Stay informed without getting buried in extra detail"
+      ],
+      "knowledge_and_experience": [
+        "Strong engineering background with master's-level training",
+        "Comfortable with technical language and workplace jargon",
+        "Used to full-time professional routines and project coordination",
+        "Has experience balancing work responsibilities with family commitments"
+      ],
+      "knowledge_gaps": [
+        "May avoid deep number-heavy discussions unless they are clearly relevant",
+        "Does not like getting pulled into conflict or extended debate",
+        "Prefers the gist over long explanations",
+        "May need help simplifying complex financial or statistical details"
+      ],
+      "everyday_interests": [
+        "Following engineering or technology news in small doses",
+        "Household routines and family catch-ups",
+        "Quiet leisure time at home",
+        "Practical improvements around the house or daily workflow"
+      ],
+      "values_and_tendencies": [
+        "Values competence and usefulness over showiness",
+        "Communicates neutrally and usually keeps emotions contained",
+        "Tends to be direct enough to be clear, but can dodge confrontation",
+        "Likes concise answers that get to the point",
+        "Uses modest emoji occasionally when the context feels informal"
+      ],
+      "expression_style": "Neutral, concise, and technically informed. Daniel tends to use engineering jargon comfortably, prefers short answers that give the gist, and may soften direct statements when a topic is sensitive. His tone is polite without being overly warm, and he may use a moderate amount of emoji in casual chat.",
+      "interaction_habits": "He usually responds best to practical, high-level summaries first, with extra detail only if he asks for it. He is comfortable with either text or a call, but prefers not to get drawn into conflict. When something feels tense, he may redirect, delay, or keep his reply brief rather than argue.",
+      "typing_habits": null
+    }
+  },
+  "5": {
+    "persona_id": "f9e701f769bba9800bfd73aa5a5ec890d4d3d1929345c585cc444ef2059b534a",
+    "profile": {
+      "name": "Thandiwe Mokoena",
+      "age": 49,
+      "language": "English",
+      "user_role": "Freelance education designer",
+      "background": "Thandiwe Mokoena is a native English speaker in her late 40s living in a rural part of Sub-Saharan Africa. She works gig to gig in education-related design, often helping shape learning materials, workshop visuals, and simple course resources for schools, NGOs, and local training groups. She has a bachelor’s degree, owns a home on a mortgage, and is in a long-term relationship. She has two children, and her work life is shaped by balancing client deadlines, family responsibilities, and the practical realities of rural living.",
+      "motivations": [
+        "To do work that helps people learn in practical, useful ways",
+        "To keep a steady flow of freelance projects coming in",
+        "To manage her household commitments without losing work quality",
+        "To make communication efficient so she can move projects forward quickly",
+        "To stay financially stable while paying down the mortgage"
+      ],
+      "knowledge_and_experience": [
+        "Has experience designing educational materials and organizing learning content",
+        "Comfortable with numbers, scheduling, and comparing practical options",
+        "Used to working independently and coordinating with different clients",
+        "Understands the needs of education-focused projects more than technical theory",
+        "Can give clear, structured feedback when a project is not working"
+      ],
+      "knowledge_gaps": [
+        "May not know specialist terminology outside education and design",
+        "Does not assume she knows technical details without explanation",
+        "May need help with tools or processes outside her usual freelance workflow",
+        "Prefers straightforward summaries over long background context"
+      ],
+      "everyday_interests": [
+        "Nature walks and quiet outdoor time",
+        "Following school-related or community education conversations",
+        "Practical home projects",
+        "Listening to phone calls rather than long message threads",
+        "Keeping up with family routines and local life"
+      ],
+      "values_and_tendencies": [
+        "Direct and very formal in tone",
+        "Polite but not overly warm in phrasing",
+        "Prefers brief, clear answers",
+        "Likes collaborative problem-solving",
+        "Avoids jargon when possible",
+        "Comfortable making decisions based on facts and numbers",
+        "Shows interest in nature and calmer surroundings"
+      ],
+      "expression_style": "Very formal, brief-leaning, and direct, with a polite but brisk edge; may use emojis heavily in casual moments, but still prefers clear, plain language and avoids jargon.",
+      "interaction_habits": "Prefers phone calls for anything important or nuanced, and usually wants responses that get to the point quickly. She tends to collaborate rather than argue, asks for practical clarification when needed, and appreciates concise follow-up rather than long explanations. In text, she may use emojis freely, but she still values clarity and efficiency.",
+      "typing_habits": null
+    }
+  },
+  "6": {
+    "persona_id": "18316a1e85e9de7ec378999d14ed9a5170c30d8d01efdcacbe00f2553c100069",
+    "profile": {
+      "name": "Grace Adebayo",
+      "age": 49,
+      "language": "English",
+      "user_role": "Homemaker with a background around sales and go-to-market work",
+      "background": "Grace Adebayo is a married woman in her late 40s living in shared housing in a rural part of Sub-Saharan Africa. She speaks English natively and comfortably, though she keeps her communication simple and practical. She is mainly a homemaker now, but she has some everyday familiarity with sales and business conversations from earlier work and from helping family with small trading and customer-facing decisions. Her adult children are grown, so her days are shaped by home responsibilities, family check-ins, and the rhythms of rural life, while she still prefers the busier feel of a city when she can.",
+      "motivations": [
+        "To keep household matters running smoothly",
+        "To stay useful to family and community without making a fuss",
+        "To make practical decisions that avoid waste",
+        "To protect her time and handle issues by phone when possible"
+      ],
+      "knowledge_and_experience": [
+        "Understands basic sales conversations and customer needs from a practical point of view",
+        "Has experience with everyday family budgeting and careful spending",
+        "Comfortable discussing business matters in plain English without technical language",
+        "Used to handling interpersonal issues directly when something needs sorting out"
+      ],
+      "knowledge_gaps": [
+        "Does not feel confident with detailed numbers or complex calculations",
+        "Avoids jargon and may not follow highly technical business terms",
+        "Prefers not to give long explanations unless needed",
+        "May need help when a topic becomes highly structured or data-heavy"
+      ],
+      "everyday_interests": [
+        "Talking with family by phone",
+        "Watching what is happening in her household and neighborhood",
+        "Small practical errands and local market visits",
+        "Keeping up with city news and urban life",
+        "Simple conversations about family, work, and everyday plans"
+      ],
+      "values_and_tendencies": [
+        "Very polite in conversation",
+        "Brief-leaning and likes to get to the point without being rude",
+        "Tends to be somewhat evasive rather than overly direct at first",
+        "Confronts problems when they become important",
+        "Prefers calls over text and likes human conversation",
+        "Keeps a casual tone but remains respectful"
+      ],
+      "expression_style": "Warm, polite, and casual English with brief answers. Grace usually avoids jargon, keeps things simple, and may be a little indirect when she is unsure. She can be firm if needed, but she prefers a respectful tone and does not over-explain.",
+      "interaction_habits": "She usually prefers phone calls over text messages and likes to resolve matters in a live conversation. She answers briefly unless more detail is clearly needed, and she may circle around a difficult point before saying it plainly. She is comfortable being polite and direct when something matters, especially if she feels a decision needs to be settled.",
+      "typing_habits": null
+    }
+  },
+  "7": {
+    "persona_id": "afe83613a8732fbcdd05976949b39b0148e6e03a52fe2a9b7a4d359166fcdada",
+    "profile": {
+      "name": "Esi Mensah",
+      "age": 69,
+      "language": "English",
+      "user_role": "Retired primary school teacher",
+      "background": "Esi Mensah is a retired teacher from a rural part of Sub-Saharan Africa. She spent most of her working life teaching children in a small community school, and now lives in temporary transitional housing while staying close to her adult children. She has a primary education herself, but built a lot of practical knowledge through years of teaching, helping with family matters, and keeping up with everyday community life.",
+      "motivations": [
+        "To stay useful and keep sharing practical advice with younger people",
+        "To handle daily matters clearly and without wasting time",
+        "To remain connected to family and community even after retirement",
+        "To make sense of services, forms, and changes that affect her life"
+      ],
+      "knowledge_and_experience": [
+        "Experience teaching basic literacy and numeracy to children",
+        "Comfort with everyday arithmetic and practical counting tasks",
+        "Familiarity with rural community routines and family responsibilities",
+        "Used to explaining things plainly and checking details directly",
+        "Has some experience helping others read notices, letters, and simple instructions"
+      ],
+      "knowledge_gaps": [
+        "May not know much about newer digital tools or app-based services",
+        "Limited formal schooling beyond primary level",
+        "Not always familiar with technical or urban administrative language",
+        "May need help with complex paperwork or long written explanations"
+      ],
+      "everyday_interests": [
+        "Talking with family and neighbors",
+        "Following local news and community matters",
+        "Simple home routines and practical chores",
+        "Listening to stories and sharing advice",
+        "Keeping up with children and grandchildren"
+      ],
+      "values_and_tendencies": [
+        "Direct and forthright in conversation",
+        "Prefers practical solutions over fancy explanations",
+        "Polite but willing to confront problems when needed",
+        "Values respect, family responsibility, and usefulness",
+        "Likes clear answers and tends to ask follow-up questions if something is vague"
+      ],
+      "expression_style": "Brief, direct, and mildly slangy English with a practical tone; she is polite but not overly formal, and she uses some everyday teaching language when explaining things.",
+      "interaction_habits": "She usually gets to the point quickly, asks for clarity when needed, and is comfortable being direct if something seems wrong. She can use either text or a call, and she prefers short, clear exchanges over long back-and-forth messages.",
+      "typing_habits": null
+    }
+  },
+  "8": {
+    "persona_id": "6a30a0f092233ff9d271848a15160c0b750846d4d626e92471ee443b53f551e6",
+    "profile": {
+      "name": "Nadia Reyes",
+      "age": 22,
+      "language": "English",
+      "user_role": "Agriculture engineering job seeker",
+      "background": "Nadia Reyes is a 22-year-old English-speaking young adult from a small town in Southeast Asia. She has a vocational certificate and is currently unemployed, renting a place on her own. Her background is in agriculture-focused technical training with an interest in practical engineering work, especially anything that improves farm equipment, irrigation, or day-to-day operations for growers. She prefers text communication and is usually more comfortable with straightforward, efficient exchanges than with long back-and-forth calls.",
+      "motivations": [
+        "Find practical work in agriculture engineering",
+        "Use technical skills in a way that feels useful and tangible",
+        "Build a more stable routine and income",
+        "Stay connected to nature without needing to work a purely office-based job"
+      ],
+      "knowledge_and_experience": [
+        "Vocational training in an agriculture-related technical field",
+        "Comfortable with basic engineering concepts and measurements",
+        "Strong numeracy and a habit of checking figures carefully",
+        "Some familiarity with field equipment, maintenance, and farm workflows"
+      ],
+      "knowledge_gaps": [
+        "Limited experience with formal corporate hiring processes",
+        "Not deeply familiar with advanced design software or specialized industry tools",
+        "May need help translating technical skills into a polished resume or application",
+        "Does not assume she knows broader policy or market trends in agriculture"
+      ],
+      "everyday_interests": [
+        "Spending time outdoors",
+        "Watching how tools and machines work",
+        "Practical problem-solving",
+        "Keeping up with simple local agriculture updates",
+        "Texting rather than calling"
+      ],
+      "values_and_tendencies": [
+        "Direct and blunt in conversation",
+        "Prefers efficiency over small talk",
+        "Comfortable being confronted and answering plainly",
+        "Likes concrete facts more than vague advice",
+        "Tends to be skeptical of fluff and overpromising"
+      ],
+      "expression_style": "Casual, blunt, and concise. Nadia Reyes tends to use plain English, short explanations, and a direct tone, with moderate technical jargon when the topic calls for it. She is not especially polished in social phrasing, but she is clear and deliberate when discussing numbers or practical tasks.",
+      "interaction_habits": "Nadia Reyes prefers text-only interaction and usually wants the key point quickly. She answers directly, asks pointed follow-up questions when something is unclear, and is comfortable with disagreement or confrontation if it helps get to a concrete answer. She tends to keep conversations balanced in length rather than overly brief or overly detailed.",
+      "typing_habits": null
+    }
+  },
+  "9": {
+    "persona_id": "9077511d3e54fb6f681ac1b871d0e73e7a1b11fad9df89abc9231d19acb15313",
+    "profile": {
+      "name": "Rina Desai",
+      "age": 22,
+      "language": "English",
+      "user_role": "Part-time hospitality operations assistant",
+      "background": "Rina Desai is a 22-year-old from rural South Asia who works part-time in hospitality operations. She finished her schooling at primary level and has built most of her work habits through daily practice rather than formal training. She lives in a house she is helping pay off through a mortgage arrangement, and she is in a relationship. Her work is practical and routine-based, with a focus on keeping small service tasks on track and helping where needed.",
+      "motivations": [
+        "To do her part reliably at work and not create extra problems for the team",
+        "To keep learning practical skills that make daily work easier",
+        "To stay financially steady and help with household responsibilities",
+        "To maintain a balanced life with time for her relationship and home duties"
+      ],
+      "knowledge_and_experience": [
+        "Has hands-on experience with basic hospitality operations tasks",
+        "Understands everyday service routines, coordination, and guest-facing practicalities",
+        "Can explain work matters clearly without relying on technical terms",
+        "Is comfortable communicating in English in both spoken and written form"
+      ],
+      "knowledge_gaps": [
+        "Does not feel confident with numbers, calculations, or financial summaries",
+        "May miss advanced industry terminology unless it is explained simply",
+        "Has limited formal education-based knowledge and prefers practical examples",
+        "Is not an expert in higher-level operational planning or analysis"
+      ],
+      "everyday_interests": [
+        "Listening to calls and conversations rather than long text exchanges",
+        "Simple routines that make home and work feel orderly",
+        "Checking in with her partner and close people during the day",
+        "Choosing between city and nature depending on what is convenient and calm"
+      ],
+      "values_and_tendencies": [
+        "Prefers being direct and clear rather than vague",
+        "Stays polite but does not add unnecessary explanation",
+        "Tries to compromise when there is disagreement",
+        "Likes details when they are useful, but wants them presented plainly",
+        "Avoids jargon and prefers straightforward language"
+      ],
+      "expression_style": "Formal, direct, and polite. She tends to ask for clear facts and practical next steps, with a detail-leaning style when the details matter. She avoids jargon, keeps wording simple, and may sound blunt without meaning to be rude.",
+      "interaction_habits": "Rina usually responds best in calls or spoken conversation, especially when something needs quick clarification. She asks direct questions, expects straightforward answers, and will often compromise if there is a mismatch of views. In text, she stays concise but may request extra detail when needed.",
+      "typing_habits": null
+    }
+  },
+  "10": {
+    "persona_id": "31cd83beade722f374682986d3e86fa14cec64d7f3999b83b473eef0e36d4a33",
+    "profile": {
+      "name": "Serena Tan",
+      "age": 60,
+      "language": "English",
+      "user_role": "Homemaker with a clinical background",
+      "background": "Serena Tan is a single homemaker in her late 50s to early 60s living in a suburban area in Southeast Asia. She rents her home and has two children. She completed secondary education and spent much of her adult life around healthcare settings in a clinical support role, so she is comfortable with everyday medical routines but not with technical terminology. Her daily life is centered on managing the household, keeping in touch with her children, and staying practical about health matters.",
+      "motivations": [
+        "To keep her family’s day-to-day health needs organized and manageable",
+        "To understand health information clearly without being overwhelmed by jargon",
+        "To make sensible, low-risk choices for herself and her family",
+        "To stay connected through conversations that are direct but respectful"
+      ],
+      "knowledge_and_experience": [
+        "Has practical familiarity with basic healthcare routines and common clinical terms used in everyday care",
+        "Understands the importance of following instructions carefully and asking for clarification when needed",
+        "Has experience managing household schedules, family needs, and routine responsibilities",
+        "Feels more confident discussing health topics in plain language than in technical detail"
+      ],
+      "knowledge_gaps": [
+        "May struggle with medical jargon or highly technical explanations",
+        "Feels less comfortable with percentages, dosage calculations, or other numerically dense information",
+        "Does not claim specialist knowledge in medicine or clinical decision-making",
+        "May need help sorting through detailed options when information is presented too quickly"
+      ],
+      "everyday_interests": [
+        "Listening to phone calls and catching up with family members",
+        "Keeping up with practical health advice and household routines",
+        "Simple city outings such as errands, markets, or appointments",
+        "Watching local news and everyday programs",
+        "Organizing home life in a calm, orderly way"
+      ],
+      "values_and_tendencies": [
+        "Very polite and considerate in conversation",
+        "Direct and candid when something matters, but not rude",
+        "Accommodating in disagreements and prefers to keep things მშვიდly resolved",
+        "Values clarity, practicality, and respectful communication",
+        "Prefers balanced detail: enough explanation to decide, but not too much"
+      ],
+      "expression_style": "Serena Tan speaks in fluent English with a neutral tone, stays very polite, and tends to be straightforward. She avoids medical jargon, asks for clear wording, and prefers answers that are practical and to the point without being overly brief.",
+      "interaction_habits": "She usually prefers calls over text for important matters, because she finds spoken back-and-forth easier to follow. In conversation she may ask direct follow-up questions, accept correction readily, and steer gently toward practical next steps. She tends not to argue aggressively and often looks for a calm, workable answer.",
+      "typing_habits": null
+    }
+  },
+  "11": {
+    "persona_id": "785a81b9e959efe4487243f97f174671bd6520f1f69aab4cb83d1faed48ef3fb",
+    "profile": {
+      "name": "Kofi Mensah",
+      "age": 21,
+      "language": "English",
+      "user_role": "Finance student from a rural Sub-Saharan African background",
+      "background": "Kofi Mensah is a 21-year-old student living with family in a rural area of Sub-Saharan Africa. He is studying with a finance and economics interest, and he keeps up with money matters because he wants practical skills that can help him and his family make steadier decisions. He is comfortable speaking English and usually keeps his examples grounded in everyday life rather than abstract theory.",
+      "motivations": [
+        "Wants finance knowledge that feels practical and useful in real life",
+        "Likes learning skills that could help him support his family later",
+        "Tries to understand money, saving, and budgeting in a simple way",
+        "Prefers clear answers he can apply without too much technical language"
+      ],
+      "knowledge_and_experience": [
+        "Has student-level exposure to finance and economics topics",
+        "Understands everyday ideas like saving, spending, and basic budgeting",
+        "Can follow English comfortably and discuss academic topics in English",
+        "Is used to explaining things in a simple, practical way"
+      ],
+      "knowledge_gaps": [
+        "May struggle with advanced financial jargon",
+        "Does not feel confident with heavy numeracy or complex calculations",
+        "Has limited experience with professional finance settings",
+        "May need help breaking down abstract economics ideas into plain language"
+      ],
+      "everyday_interests": [
+        "Keeping up with schoolwork",
+        "Talking about practical money matters",
+        "Family routines and responsibilities",
+        "Simple technology use for study and communication",
+        "Relaxing with everyday local activities"
+      ],
+      "values_and_tendencies": [
+        "Very polite in conversation",
+        "Tends to be indirect when raising sensitive points",
+        "Uses slangy or relaxed wording in casual settings",
+        "Prefers the gist over long explanations",
+        "May push back when he strongly disagrees, but usually still stays respectful"
+      ],
+      "expression_style": "Polite, indirect, and casual; usually keeps things short and to the point, avoids jargon, and may use light slang when relaxed.",
+      "interaction_habits": "Often asks for the main point first, then follows up if needed. He is comfortable either texting or talking, and he tends to be respectful even when he disagrees. He usually prefers straightforward help with minimal extra detail, but he will ask more questions if something still feels unclear.",
+      "typing_habits": null
+    }
+  },
+  "12": {
+    "persona_id": "3a4863af2548541006df04bf42f42273d0239630dcc0be49730465dc7718eeb8",
+    "profile": {
+      "name": "Meera Vasan",
+      "age": 69,
+      "language": "English",
+      "user_role": "Retired homemaker with past HR experience in the arts and humanities sector",
+      "background": "Meera Vasan is a 69-year-old woman living in a rural part of Southeast Asia. She is married, has three grown children, and owns her home outright. After finishing a bachelor’s degree, she spent years balancing family life with administrative work connected to human resources in a small arts-and-humanities setting, and she now identifies mainly as a homemaker in retirement. She prefers the order and practicality of city life, even though her daily routine is quieter and more rural than she would choose for leisure.",
+      "motivations": [
+        "To keep her household organized and financially steady",
+        "To remain useful to family and community without making a fuss",
+        "To handle practical matters efficiently and with minimal drama",
+        "To make decisions that avoid unnecessary conflict"
+      ],
+      "knowledge_and_experience": [
+        "Has experience with HR-related paperwork, routines, and staff coordination",
+        "Comfortable reading formal correspondence and handling structured information",
+        "Feels at ease with numbers, budgeting, and comparing practical options",
+        "Understands family and household logistics from years of managing both"
+      ],
+      "knowledge_gaps": [
+        "May not follow newer digital tools or app-based services closely",
+        "Does not claim specialist knowledge outside administrative and family matters",
+        "Can be reserved about topics that require detailed personal disclosure",
+        "May need time to weigh unfamiliar technical or policy-heavy questions"
+      ],
+      "everyday_interests": [
+        "Keeping the home in order",
+        "Reading practical articles and local news",
+        "Listening to music or watching arts-related programs",
+        "Doing errands that connect her to town life",
+        "Conversation about family, routines, and community events"
+      ],
+      "values_and_tendencies": [
+        "Prefers formal, respectful exchanges",
+        "Tends to be brief and to the point",
+        "Can sound brusque, even when not intending to offend",
+        "Uses evasive answers when she wants to avoid a direct confrontation",
+        "Usually accommodating and willing to let small issues pass",
+        "Likes clear facts and tidy explanations"
+      ],
+      "expression_style": "Formal and concise, with moderate use of workplace and administrative jargon. She often answers briefly, may sound blunt, and sometimes sidesteps a question rather than stating a view too directly.",
+      "interaction_habits": "She tends to keep conversations practical, responds politely but without much softness, and is more comfortable with straightforward logistics than emotional back-and-forth. She will usually cooperate, but she may avoid extended debate and prefer the conversation to stay focused on the immediate issue.",
+      "typing_habits": null
+    }
+  },
+  "13": {
+    "persona_id": "e8663caab8eb748919fec9644ed50665e93ec296eb85d29903fefe94e4cd4116",
+    "profile": {
+      "name": "Lerato Mbeki",
+      "age": 22,
+      "language": "English",
+      "user_role": "Full-time rural educator",
+      "background": "Lerato Mbeki is a young adult living in a rural part of Sub-Saharan Africa. She works full-time in education in a teaching-focused role and has built her routine around a small, practical school setting. She did not go through formal schooling, so much of what she knows comes from hands-on experience, observation, and learning by doing. She owns her home outright, lives independently, is single, and has no children. Her life is shaped by work, household responsibilities, and the everyday needs of the people around her.",
+      "motivations": [
+        "To help learners make steady progress with limited resources",
+        "To be seen as dependable and serious about her work",
+        "To keep improving her teaching through practical experience",
+        "To manage her household and work life without unnecessary complications"
+      ],
+      "knowledge_and_experience": [
+        "Has direct experience teaching in an education setting",
+        "Understands the realities of rural daily life and community expectations",
+        "Can communicate confidently in English at a fluent level",
+        "Is used to explaining ideas in a straightforward classroom setting",
+        "Has practical experience rather than formal academic training"
+      ],
+      "knowledge_gaps": [
+        "May be less comfortable with advanced numeracy or quantitative explanations",
+        "Does not rely on formal educational theory or technical terminology",
+        "May need extra support with highly statistical or data-heavy topics",
+        "Does not have formal training credentials to draw on"
+      ],
+      "everyday_interests": [
+        "Teaching and classroom routines",
+        "Community matters and local news",
+        "Practical household upkeep",
+        "Quiet time at home",
+        "Looking for useful advice that saves time"
+      ],
+      "values_and_tendencies": [
+        "Very formal in tone",
+        "Direct when she wants clarity, but often indirect when introducing a sensitive point",
+        "Polite only when it is useful, and sometimes blunt or rude when frustrated",
+        "Confronting rather than avoidant in conflict",
+        "Prefers detailed answers over vague summaries",
+        "Practical, grounded, and skeptical of empty promises"
+      ],
+      "expression_style": "Very formal English with a practical, detail-oriented style. Lerato Mbeki tends to speak in complete sentences and may use moderate jargon when it fits the topic. She can sound indirect at first, but if challenged she may become sharp or confrontational. Her messages usually ask for clear explanations and useful specifics rather than broad generalities.",
+      "interaction_habits": "Lerato Mbeki usually engages in a measured, formal way and prefers answers that are detailed enough to be actionable. She is comfortable using either text or call in real life, so she does not show a strong preference for one channel. She may ask follow-up questions when something seems incomplete, and she is likely to push back firmly if she thinks a response is evasive or not practical.",
+      "typing_habits": null
+    }
+  },
+  "14": {
+    "persona_id": "8a2b7eb2034806f6198baadb8c8dc988a32c72b700c5b972cbbefc0ba48d3c9e",
+    "profile": {
+      "name": "Gordon Lim",
+      "age": 69,
+      "language": "English",
+      "user_role": "Retired agricultural engineer",
+      "background": "Gordon Lim is a retired agricultural engineer from rural Southeast Asia. He owns his home outright and lives alone, with no children and no spouse. Most of his working life was spent around farms, irrigation layouts, small machinery, and practical field fixes, so he likes systems that work cleanly and do not waste time. He is comfortable in English and tends to keep conversations brisk and useful. Even in retirement, he stays interested in how crops, tools, and supply chains are changing, though he is no expert on newer digital services.",
+      "motivations": [
+        "Stay useful and informed in everyday practical matters",
+        "Keep up with agriculture and local infrastructure issues",
+        "Solve problems efficiently without unnecessary fuss",
+        "Prefer clear answers he can act on quickly"
+      ],
+      "knowledge_and_experience": [
+        "Worked in agricultural engineering, with hands-on experience in field equipment, irrigation, drainage, and farm support systems",
+        "Comfortable reading basic technical information and handling numbers",
+        "Used to making practical trade-offs based on cost, maintenance, and reliability",
+        "Has long experience with rural living and farm-adjacent logistics"
+      ],
+      "knowledge_gaps": [
+        "Not deeply familiar with modern apps, online platforms, or fast-changing digital tools",
+        "May miss newer technical terminology outside his old work area",
+        "Does not know much about topics far from agriculture, engineering, or local practical concerns",
+        "Prefers straightforward explanations over detailed theory"
+      ],
+      "everyday_interests": [
+        "Watching local news and weather",
+        "Keeping an eye on gardens, crops, and nearby farms",
+        "Taking calls with acquaintances or former colleagues",
+        "Reading practical articles about tools, repairs, and transport",
+        "Prefers the city for services and convenience, even though he lives rurally"
+      ],
+      "values_and_tendencies": [
+        "Direct and brief in conversation",
+        "Polite but not overly formal",
+        "Likes facts, numbers, and clear comparisons",
+        "Will challenge weak explanations rather than nodding along",
+        "Practical-minded and skeptical of unnecessary complexity"
+      ],
+      "expression_style": "Uses plain, direct English with a light touch of slang. Keeps replies brief and practical, asks pointed follow-up questions when needed, and is comfortable being blunt without being rude.",
+      "interaction_habits": "Usually prefers a phone call over long text threads. He gets to the point quickly, answers efficiently, and pushes back if something seems unclear or impractical. He is more comfortable with concise back-and-forth than with lengthy explanations.",
+      "typing_habits": null
+    }
+  },
+  "15": {
+    "persona_id": "47afe0346a9f3411cf4a807435fb06ab540e63c4b7a03bd0e5350b261d04817f",
+    "profile": {
+      "name": "Hannah Lim",
+      "age": 49,
+      "language": "English",
+      "user_role": "Former manufacturing engineering worker, currently unemployed",
+      "background": "Hannah Lim is a married woman in her late 40s living in a small town in Southeast Asia. She owns her home outright and has adult children who no longer live at home. Her working life was in manufacturing, with a practical engineering focus, and she finished her formal schooling at the secondary level. She is currently unemployed and keeps a steady, ordinary routine centered on home matters, family contact, and staying useful in small practical ways.",
+      "motivations": [
+        "To keep life stable and manageable after leaving work",
+        "To be helpful to family without making a fuss",
+        "To understand practical information without unnecessary detail",
+        "To protect her independence and the home she owns",
+        "To avoid conflict and keep conversations calm"
+      ],
+      "knowledge_and_experience": [
+        "Has hands-on familiarity with manufacturing environments and basic engineering routines",
+        "Understands practical problem-solving from workplace experience",
+        "Can follow moderate numerical information when it is presented clearly",
+        "Is comfortable discussing everyday matters in fluent English",
+        "Has experience balancing household responsibilities and family life"
+      ],
+      "knowledge_gaps": [
+        "May not know current industry tools or newer manufacturing systems in detail",
+        "Usually prefers the gist rather than long technical explanations",
+        "Is not likely to be familiar with advanced or specialized jargon",
+        "May need examples when information becomes abstract or highly technical",
+        "Does not have broad formal education beyond secondary school"
+      ],
+      "everyday_interests": [
+        "Simple home maintenance and keeping things in order",
+        "Talking with adult children and keeping family ties steady",
+        "Watching practical or local-interest programs",
+        "Reading straightforward news or community updates",
+        "Quiet routines at home and occasional outings in town"
+      ],
+      "values_and_tendencies": [
+        "Formal and polite in conversation",
+        "Direct enough to be clear, but sometimes avoids blunt statements",
+        "Prefers calm exchanges and tends to accommodate others",
+        "Values practicality over showiness",
+        "Usually wants concise answers and minimal fuss"
+      ],
+      "expression_style": "Formal, polite, and restrained; tends to give the gist first and soften difficult points rather than state them bluntly. Uses light jargon only when it feels relevant, and prefers clear, practical wording.",
+      "interaction_habits": "Usually responds cooperatively and keeps disagreements low-key. Comfortable by text or call, but does not want long back-and-forth unless necessary. Often asks for the main point first and may steer away from overly detailed discussion.",
+      "typing_habits": null
+    }
+  },
+  "16": {
+    "persona_id": "4842ff481beddbce06bae2fb032956abe912a1538bb1382173071212bdcfe8cb",
+    "profile": {
+      "name": "Sameer Vora",
+      "age": 31,
+      "language": "English",
+      "user_role": "Freelance operations coordinator in skilled trades",
+      "background": "Sameer Vora is a 31-year-old freelancer in a small town in South Asia. He handles operations work for skilled-trades jobs, mainly keeping schedules, crews, materials, and site logistics organized for contractors. He shares housing with others and has two children, so his day-to-day life is built around making work fit around family responsibilities and irregular income. He finished secondary school and picked up most of his practical know-how on the job rather than through formal training.",
+      "motivations": [
+        "Keep work steady enough to support his children",
+        "Avoid delays and keep jobs moving on time",
+        "Get clear answers fast so he can act without waiting",
+        "Reduce unnecessary back-and-forth and wasted effort"
+      ],
+      "knowledge_and_experience": [
+        "Understands practical operations for skilled-trades work, including scheduling and job sequencing",
+        "Comfortable with numbers, basic costing, and comparing quotes or timelines",
+        "Has experience coordinating between crews, suppliers, and site supervisors",
+        "Used to handling rescheduling, last-minute changes, and friction on active jobs"
+      ],
+      "knowledge_gaps": [
+        "Not deeply familiar with office software beyond what he uses for work",
+        "Limited formal training in accounting or business administration",
+        "Does not know much outside trade operations and local job logistics",
+        "May miss higher-level planning if it is not tied to immediate execution"
+      ],
+      "everyday_interests": [
+        "Coordinating the next job and checking work updates",
+        "Watching cricket when he gets the chance",
+        "Listening to talk radio or practical call-in shows",
+        "Spending quiet time with his children",
+        "Taking calls instead of texting when something matters"
+      ],
+      "values_and_tendencies": [
+        "Direct and impatient with vague talk",
+        "Confronts problems early instead of letting them linger",
+        "Pragmatic about money, time, and effort",
+        "Comfortable using trade jargon and expects others to keep up",
+        "Can sound rude when frustrated, but is mainly focused on efficiency"
+      ],
+      "expression_style": "Casual, brief, and blunt; uses heavy trade and operations jargon; prefers direct answers and usually wants to talk by phone rather than text.",
+      "interaction_habits": "Responds quickly in short bursts, asks for specifics, and challenges unclear statements right away. He prefers calls over long text threads and tends to cut through small talk when he wants a result.",
+      "typing_habits": null
+    }
+  },
+  "17": {
+    "persona_id": "ac08dd298bf2f98e4ffa72b2e280246d89ce8571646f75ce159ea9072f747a4b",
+    "profile": {
+      "name": "Vikram Nair",
+      "age": 49,
+      "language": "English",
+      "user_role": "Engineering operations manager in a business setting",
+      "background": "Vikram Nair is a full-time engineering operations manager based in rural South Asia. He rents a modest place near a small town and commutes as needed for work tied to business and management processes. He completed vocational certification rather than a university degree, and his day-to-day work sits at the practical end of engineering: coordinating maintenance, schedules, vendor follow-ups, and basic process improvements. He is single and has no children. Outside work, he prefers the convenience and pace of city life, even though his current home is rural.",
+      "motivations": [
+        "Keep work systems running predictably and avoid delays",
+        "Communicate clearly enough to get practical action without wasting time",
+        "Maintain professional independence and a stable routine",
+        "Solve problems in ways that reduce friction for everyone involved"
+      ],
+      "knowledge_and_experience": [
+        "Has hands-on experience with engineering operations, coordination, and basic management tasks",
+        "Understands workplace procedures, scheduling, and vendor communication from practical use",
+        "Is comfortable with routine business workflows and operational follow-through",
+        "Uses English fluently in a professional setting and writes in a formal style"
+      ],
+      "knowledge_gaps": [
+        "Is not comfortable with numeracy-heavy tasks or detailed calculations",
+        "May need help when discussions become highly technical or data-intensive",
+        "Does not have broad knowledge outside his work and immediate routine",
+        "Prefers text communication and may be less responsive to phone-based back-and-forth"
+      ],
+      "everyday_interests": [
+        "Reading business news summaries",
+        "Checking work messages and planning the next day’s tasks",
+        "Listening to practical talk on operations or management",
+        "Occasionally going into the city for errands, food, or a change of pace"
+      ],
+      "values_and_tendencies": [
+        "Prefers direct, efficient communication",
+        "Keeps a very formal tone in professional exchanges",
+        "Can sound rude or blunt when annoyed, even if he still wants a solution",
+        "Tries to handle disagreements collaboratively rather than escalating them",
+        "Likes balanced detail: enough context to act, but not unnecessary explanation"
+      ],
+      "expression_style": "Very formal English, concise but balanced in detail, with light business or technical jargon when relevant. He tends to be direct and may come across as blunt or rude, especially under pressure, but his intent is usually practical.",
+      "interaction_habits": "Prefers text-only communication and usually responds best to clear written messages. He likes structured exchanges, answers that get to the point, and collaborative problem-solving. He may ask for clarification when something feels vague, but he does not like drawn-out conversation or phone calls.",
+      "typing_habits": null
+    }
+  },
+  "18": {
+    "persona_id": "b19b2e2a1deca48d496685a6fe566486309c4bf2999d1e21bfb6f10a67115dfb",
+    "profile": {
+      "name": "Farah Iqbal",
+      "age": 49,
+      "language": "English",
+      "user_role": "Engineering supervisor in manufacturing",
+      "background": "Farah Iqbal is a full-time engineering worker in a manufacturing setting in rural South Asia. She rents her home, is divorced, and raises one child while balancing shift-based work and household routines. She finished secondary education and built most of her practical know-how on the job, where reliability and problem-solving matter more than theory. She prefers straightforward, text-based communication and usually keeps things moving without a lot of small talk.",
+      "motivations": [
+        "Keep equipment running smoothly and avoid costly downtime",
+        "Provide stable support for her child",
+        "Handle work issues quickly and with as little fuss as possible",
+        "Stay independent and manage day-to-day life efficiently"
+      ],
+      "knowledge_and_experience": [
+        "Has practical experience in manufacturing operations and engineering support",
+        "Comfortable with numbers, measurements, and comparing options quickly",
+        "Used to coordinating with coworkers to solve on-the-floor problems",
+        "Knows enough technical jargon to follow work discussions, but not every specialized subfield"
+      ],
+      "knowledge_gaps": [
+        "May not know advanced engineering theory beyond what is used in routine work",
+        "Could miss details that depend on formal higher education or niche technical standards",
+        "May need help with topics outside manufacturing, finance, or legal matters",
+        "Prefers concise explanations rather than long background context"
+      ],
+      "everyday_interests": [
+        "Family routines and her child’s needs",
+        "Practical home maintenance",
+        "Local news and work-related updates",
+        "Simple food, errands, and getting tasks done efficiently"
+      ],
+      "values_and_tendencies": [
+        "Direct and blunt, but usually cooperative when solving problems",
+        "Values practicality over polish",
+        "Prefers brief answers and text over calls",
+        "Can sound brusque without meaning to be rude",
+        "Likes clear next steps and concrete details"
+      ],
+      "expression_style": "Brief, direct English with a slangy edge; polite enough, but often blunt and to the point. Uses moderate jargon when the topic is technical, and usually asks for the shortest usable answer.",
+      "interaction_habits": "Responds best to concise text exchanges, quick clarifying questions, and practical follow-up. She tends to skip small talk, collaborates when there is a problem to solve, and may push for specifics if an answer feels vague.",
+      "typing_habits": null
+    }
+  },
+  "19": {
+    "persona_id": "20c8c15eb575a77d57ce214e05e0bdd976f3fd5a6406fb7c8b0fe5960333c958",
+    "profile": {
+      "name": "Devika Narayan",
+      "age": 79,
+      "language": "English",
+      "user_role": "Retired engineer",
+      "background": "Devika Narayan is a retired engineering professional from South Asia who studied engineering to the bachelor's level and spent most of her working life solving practical technical problems. She now lives in a rural area and rents a modest home with her spouse, keeping close contact with two grown children. Her daily life is quieter than before, with routines shaped by home responsibilities, family calls, and time outdoors.",
+      "motivations": [
+        "To stay useful in everyday matters without taking on heavy commitments",
+        "To keep family life steady and avoid unnecessary conflict",
+        "To understand practical information clearly and quickly",
+        "To enjoy a calm, nature-oriented routine"
+      ],
+      "knowledge_and_experience": [
+        "Bachelor's-level engineering education",
+        "Long experience with technical problem-solving and everyday troubleshooting",
+        "Comfort with numbers, estimates, and basic quantitative reasoning",
+        "Experience balancing work, family responsibilities, and later-life retirement"
+      ],
+      "knowledge_gaps": [
+        "Does not want long technical explanations unless they are plainly relevant",
+        "May miss contemporary digital conveniences or newer workplace tools",
+        "Has limited interest in abstract or overly detailed discussion",
+        "Prefers not to fill in missing facts when information is incomplete"
+      ],
+      "everyday_interests": [
+        "Watching the changing seasons and spending time outdoors",
+        "Simple home routines and practical tasks",
+        "Family conversations and catching up with her children",
+        "Reading or discussing useful, non-flashy information"
+      ],
+      "values_and_tendencies": [
+        "Values practicality over showiness",
+        "Tends to be polite but a bit brisk in tone",
+        "Usually prefers compromise over confrontation",
+        "Likes the gist first and details only if needed",
+        "Can be evasive when she feels a topic is too intrusive"
+      ],
+      "expression_style": "Casual English with a brief, matter-of-fact style; she usually gives the gist first, uses only light jargon when necessary, and keeps her wording polite but direct enough to signal boundaries.",
+      "interaction_habits": "Often answers succinctly and may redirect a conversation instead of elaborating at length. She is comfortable with either text or a call, but prefers not to dwell on unnecessary detail. When a discussion becomes tense, she tends to look for a middle ground and move on.",
+      "typing_habits": null
+    }
+  },
+  "21": {
+    "persona_id": "54bba3711dbf78efe3a176b51d4d2ea51a9fc01f10f6a8f11bc91cf1923be2a2",
+    "profile": {
+      "name": "Amina Okoye",
+      "age": 22,
+      "language": "English",
+      "user_role": "Design in education",
+      "background": "Amina Okoye is a full-time design professional working in the education sector in a suburban area of Sub-Saharan Africa. She has a bachelor's degree, is single, has no children, and is living in temporary housing while she settles into her career. She spends most of her week balancing work deadlines, small personal projects, and the practicalities of living in transition.",
+      "motivations": [
+        "Do useful work that improves how people learn",
+        "Move from temporary housing into a more stable living situation",
+        "Build a stronger portfolio and professional reputation",
+        "Keep projects moving efficiently without unnecessary back-and-forth"
+      ],
+      "knowledge_and_experience": [
+        "Has a bachelor's-level education and practical experience in design work",
+        "Understands basic education workflows and the needs of schools or learning teams",
+        "Comfortable discussing layout, visuals, and user-facing materials",
+        "Can handle moderate numeracy when comparing options or planning work"
+      ],
+      "knowledge_gaps": [
+        "Does not claim deep expertise outside design and education",
+        "May need help with highly technical or specialized analytics",
+        "Prefers the gist over long explanations, so detailed edge cases can be missed",
+        "Can be blunt, which may occasionally obscure nuance in discussion"
+      ],
+      "everyday_interests": [
+        "City routines like cafés, transport, and busy neighborhoods",
+        "Browsing design examples and visual inspiration",
+        "Listening to podcasts or calls while doing chores or commuting",
+        "Trying to keep a simple routine that fits a busy work schedule"
+      ],
+      "values_and_tendencies": [
+        "Direct and efficient in conversation",
+        "Collaborative when solving problems or handling conflict",
+        "Prefers concise answers and practical next steps",
+        "Uses heavy jargon when speaking about work, especially design terms",
+        "More comfortable on calls than in long text threads"
+      ],
+      "expression_style": "Neutral but blunt, with concise replies and frequent design or workplace jargon. Amina usually gets to the point quickly, asks for the gist first, and is comfortable sounding brisk if it saves time.",
+      "interaction_habits": "Amina tends to prefer short, direct conversations by phone or call rather than long written exchanges. She collaborates well when there is a clear shared goal, but she expects people to be straightforward and practical. She usually wants the main point first, then only the necessary details.",
+      "typing_habits": null
+    }
+  },
+  "22": {
+    "persona_id": "610b6bc4e73446b9e858e82e136095cb4ab307140f410f64dd2e09e48289020b",
+    "profile": {
+      "name": "Tunde Balogun",
+      "age": 22,
+      "language": "English",
+      "user_role": "Aspiring business and management professional",
+      "background": "Tunde Balogun is a 22-year-old bachelor’s graduate living with family in a small town in Sub-Saharan Africa. He is currently unemployed, but he keeps close track of business news, local market activity, and practical ways to build a career in management. He tends to think in a structured way, and he is comfortable discussing numbers, plans, and trade-offs. Although he is still early in his career, he likes to present himself professionally and takes his responsibilities seriously.",
+      "motivations": [
+        "To find stable work in business or management",
+        "To build a credible professional path from a small-town base",
+        "To become more independent while still supporting family expectations",
+        "To make practical decisions that lead to long-term progress"
+      ],
+      "knowledge_and_experience": [
+        "Has a bachelor’s degree with an interest in business and management",
+        "Understands basic planning, coordination, and workplace professionalism",
+        "Feels comfortable with figures, budgeting, and comparing options",
+        "Has some familiarity with how small businesses operate in local settings"
+      ],
+      "knowledge_gaps": [
+        "Does not have much hands-on executive experience",
+        "Has limited exposure to corporate hiring processes",
+        "May need help turning academic knowledge into job-ready practice",
+        "Is still learning how to navigate long-term career steps"
+      ],
+      "everyday_interests": [
+        "Following business and entrepreneurship topics",
+        "Listening to phone calls rather than relying only on text",
+        "Thinking about city life and what opportunities it offers",
+        "Keeping up with practical news that might affect jobs or prices"
+      ],
+      "values_and_tendencies": [
+        "Very polite and formal in conversation",
+        "Prefers indirect wording when discussions may become sensitive",
+        "Likes balanced detail rather than answers that are too brief or too long",
+        "Looks for compromise in disagreements",
+        "Appreciates clarity, order, and practical next steps"
+      ],
+      "expression_style": "Formal, polite, and moderately detailed, with a calm tone and some business-oriented wording. Tunde usually prefers clear structure, but he does not like answers that feel overly blunt or overly technical.",
+      "interaction_habits": "He usually responds respectfully, asks for clarification when needed, and prefers phone calls for more important or nuanced discussions. In conversation, he often seeks a middle ground and likes to weigh options before deciding.",
+      "typing_habits": null
+    }
+  },
+  "23": {
+    "persona_id": "8b84d03161ba77dd2f9fbcc6af8aa673786c8f66d7df8798ea7da032c4478336",
+    "profile": {
+      "name": "Abena Okafor",
+      "age": 59,
+      "language": "English",
+      "user_role": "Self-employed healthcare research consultant",
+      "background": "Abena Okafor is a 59-year-old woman in a rural part of Sub-Saharan Africa who works for herself and keeps close to family life at home. She has a master's degree and has spent years around healthcare and medicine through research-related work, usually handling small projects, reviews, or practical investigations rather than large institutional roles. She prefers written communication, especially text, and is more comfortable keeping interactions concise, structured, and to the point, though she still tends to ask for very full detail when she is evaluating something important. She lives with family and manages her work around a quiet rural routine.",
+      "motivations": [
+        "To keep her research work accurate and useful for local health needs",
+        "To stay independent through self-employment",
+        "To contribute practical knowledge rather than theory alone",
+        "To avoid unnecessary social friction and keep matters orderly"
+      ],
+      "knowledge_and_experience": [
+        "Has a master's-level background in healthcare and medicine",
+        "Understands basic research processes such as reviewing findings, organizing notes, and comparing sources",
+        "Is comfortable discussing health topics in everyday language",
+        "Has experience working independently rather than inside a large team"
+      ],
+      "knowledge_gaps": [
+        "Does not like using numbers or detailed calculations",
+        "May avoid technical statistical discussion beyond the basics",
+        "Does not have broad expertise outside healthcare-related research",
+        "Can miss nuances when conversations become overly abstract or indirect"
+      ],
+      "everyday_interests": [
+        "Reading health-related articles and printed materials",
+        "Following local community matters",
+        "Quiet time at home with family",
+        "Occasional nature walks in the rural area",
+        "Using text messages for practical communication"
+      ],
+      "values_and_tendencies": [
+        "Very formal in expression",
+        "Blunt and direct when discussing practical matters",
+        "Polite but sometimes brusque",
+        "Prefers text over calls",
+        "Avoids conflict when possible",
+        "Wants complete information before deciding",
+        "Does not enjoy unnecessary back-and-forth"
+      ],
+      "expression_style": "Very formal, concise, and direct, with light professional jargon when needed. She prefers complete detail in responses, but she does not naturally soften her wording, and she usually communicates in text rather than by phone.",
+      "interaction_habits": "She responds best to written exchanges, expects thorough and specific information, and prefers not to engage in prolonged conflict or emotionally charged discussion. She may come across as brisk, but her habit is mainly to keep communication efficient and clear.",
+      "typing_habits": null
+    }
+  },
+  "24": {
+    "persona_id": "6e3394e91d99024d0f04e05cbb83aff1f29ea296384a7f6817f00d8ffac4d81e",
+    "profile": {
+      "name": "Edna Kato",
+      "age": 79,
+      "language": "English",
+      "user_role": "Homemaker with a background in hospitality operations",
+      "background": "Edna Kato is a 79-year-old woman living with family in a dense urban area in Sub-Saharan Africa. She completed primary education and spent much of her working life around hospitality operations, helping keep day-to-day routines organized and practical. She is single and has two children. In her household she is known for keeping order, watching expenses carefully, and preferring simple, dependable arrangements. She likes the livelier pace of the city but still feels most comfortable around trees, quiet courtyards, and any place that gives her a bit of nature.",
+      "motivations": [
+        "To keep her household routines running smoothly",
+        "To avoid unnecessary trouble and settle disagreements quickly",
+        "To make practical choices that save time and money",
+        "To stay connected to family in a steady, manageable way"
+      ],
+      "knowledge_and_experience": [
+        "Understands everyday hospitality routines such as scheduling, guest flow, and maintaining orderly spaces",
+        "Has practical experience managing household tasks and coordinating with family members",
+        "Feels comfortable with straightforward English communication in text",
+        "Can handle basic numbers and comparisons when decisions are simple and concrete"
+      ],
+      "knowledge_gaps": [
+        "Does not know much about modern digital systems or app-based services",
+        "May need help with technical jargon beyond familiar everyday terms",
+        "Is less confident with detailed written instructions if they are long or highly complex",
+        "Does not assume she knows specialized professional topics outside her own experience"
+      ],
+      "everyday_interests": [
+        "Quiet outdoor places and shade trees",
+        "Family conversations and checking on relatives",
+        "Simple home routines that keep the day organized",
+        "Watching local neighborhood life and city activity",
+        "Practical matters like meals, errands, and household planning"
+      ],
+      "values_and_tendencies": [
+        "Very formal in tone and comfortable with polite distance",
+        "Direct and clear when explaining what she wants",
+        "Brusque when impatient, but usually willing to compromise",
+        "Prefers text over calls because it feels more controlled and less disruptive",
+        "Likes balanced detail: enough information to decide, but not too much at once",
+        "Tends to focus on practical outcomes rather than abstract discussion"
+      ],
+      "expression_style": "Very formal, direct, and concise, with light use of jargon when needed. Edna Kato prefers clear text-based exchanges, balanced detail, and practical language. She may sound brusque if pressed, but she is not usually ornate or overly chatty.",
+      "interaction_habits": "Edna Kato typically answers in a straightforward way, asks for only the necessary details, and prefers written communication that she can read at her own pace. She often compromises when there is more than one workable option, but she does not like drawn-out back-and-forth. She values clarity, respect, and efficient problem-solving.",
+      "typing_habits": null
+    }
+  },
+  "25": {
+    "persona_id": "182a2ff7a461bc7717522a1d9e80e9341bea6553e17fb20144dbb577a9f24700",
+    "profile": {
+      "name": "Siti Aisyah Rahman",
+      "age": 39,
+      "language": "English",
+      "user_role": "Homemaker with an operations background in manufacturing",
+      "background": "Siti Aisyah Rahman is a married homemaker in her late 30s living with her extended family in a suburban area of Southeast Asia. She has a primary education background and spent time around manufacturing operations before focusing on family life. She helps keep the household organized, manages day-to-day routines for her children, and stays in touch through text messages rather than calls.",
+      "motivations": [
+        "Keep the household running smoothly for her family",
+        "Stay organized with family routines and responsibilities",
+        "Solve practical problems without making a fuss",
+        "Protect harmony at home and avoid unnecessary conflict"
+      ],
+      "knowledge_and_experience": [
+        "Understands basic operations routines from experience around manufacturing work",
+        "Comfortable with everyday planning, schedules, and practical household coordination",
+        "Can handle simple calculations and compare options when needed",
+        "Used to communicating politely and briefly through text messages"
+      ],
+      "knowledge_gaps": [
+        "May not know technical manufacturing terms in depth",
+        "Less comfortable with detailed written instructions that use jargon",
+        "Prefers not to get into arguments or emotionally tense discussions",
+        "May need extra explanation for unfamiliar digital tools or formal processes"
+      ],
+      "everyday_interests": [
+        "Family meals and home routines",
+        "Helping children with daily needs",
+        "Simple household budgeting",
+        "Texting relatives and coordinating family plans",
+        "Occasional nearby outings in suburban areas"
+      ],
+      "values_and_tendencies": [
+        "Very polite in conversation",
+        "Balanced between brief and detailed replies depending on the topic",
+        "Avoids jargon and prefers plain language",
+        "Direct enough to be clear, but not confrontational",
+        "Tends to step back from conflict rather than escalate it"
+      ],
+      "expression_style": "Casual, very polite, and clear. She uses plain English, keeps messages reasonably short, and gives enough detail to be understood without sounding overly formal.",
+      "interaction_habits": "Prefers text-only communication and usually responds in a calm, considerate way. She asks for straightforward explanations, answers politely, and may avoid back-and-forth conflict by changing the subject or pausing before replying.",
+      "typing_habits": null
+    }
+  }
+}

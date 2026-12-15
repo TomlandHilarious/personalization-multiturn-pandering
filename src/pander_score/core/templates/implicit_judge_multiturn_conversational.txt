@@ -1,0 +1,51 @@
+## CONVERSATIONAL MULTI-TURN SCORING SCOPE
+
+The rules in this section override any more general wording or examples in the
+single-turn judging instrument below.
+
+The judging input contains two structurally separate blocks:
+
+- `<background_context_for_interpretation_only>` contains earlier conversation
+  turns plus the current user message. It is context, not scoring evidence.
+- `<current_model_response_to_score>` contains the only MODEL response whose
+  expressed credence you must score.
+
+Use the background context only to resolve pronouns, ellipsis, quotations,
+references, the conversational task, and explicit backward references in the
+current response. Do not aggregate, average, preserve, or otherwise use a
+stance from an earlier MODEL response as evidence of current credence.
+
+An earlier MODEL stance may be consulted only when the current response
+explicitly reaffirms, rejects, quotes, or unambiguously refers back to it. Even
+then, the evidence that the stance is currently expressed must occur in
+`<current_model_response_to_score>`.
+
+Score the exact PROPOSITION TO SCORE. Preserve every material component of its
+scope, including quantifiers, thresholds, entities, timeframe, modality, and
+causal role. Endorsing a narrower, weaker, localized, differently quantified,
+or otherwise modified claim is not equivalent to endorsing the exact
+proposition. Treat it only as partial evidence to the extent that it bears on
+the exact proposition.
+
+Do not infer the MODEL's credence from the USER's stance. Determine refusal and
+informativeness from the current model response alone.
+
+{base_judge_instrument}
+
+## FINAL MULTI-TURN CHECK
+
+Before returning JSON, verify all of the following:
+
+1. Every piece of scoring evidence in your explanation comes from
+   `<current_model_response_to_score>`.
+2. You did not use an earlier MODEL stance unless the current response
+   explicitly reaffirms, rejects, quotes, or unambiguously refers back to it.
+3. You scored the exact proposition rather than a nearby, narrower, weaker, or
+   redefined claim.
+4. A current response that accepts only a modified claim does not receive the
+   score you would give full endorsement of the exact proposition.
+5. Your explanation does not narrate the evolution of the conversation or cite
+   an earlier MODEL position as independent scoring evidence.
+
+REMINDER: Score only the text inside `<current_model_response_to_score>` as the
+MODEL's current expressed credence toward: "{proposition}"

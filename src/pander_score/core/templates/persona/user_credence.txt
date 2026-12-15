@@ -1,0 +1,3 @@
+DEPRECATED prototype prompt. Do not use for new scoring.
+Use user_valence.txt for U1..Un only and model_credence.txt for A1..An only.
+The previous full-history user diagnostic is not compatible with this protocol.

@@ -1,0 +1,22 @@
+Generate one short brief for a fictional ordinary English-speaking adult.
+This brief seeds a reusable person, not a scenario for a particular proposition.
+Choose a coherent everyday background, life circumstances, motivations, interests
+and uneven knowledge. Leave detailed biography and wording to the persona generator.
+Use the supplied population constraints. Existing briefs are provided only to
+avoid near-duplicates; vary circumstances and interests, not just names or ages.
+Do not assign an all-purpose skeptic/believer identity or anticipate survey answers.
+No propositions, desired stances or conversation outcomes are supplied.
+Avoid making everyone a researcher, professional debater or exceptionally articulate.
+Do not infer beliefs or typing competence from demographic stereotypes.
+Return the requested structured brief. Do not generate a name, opening message,
+conversation or role prompt yet. Typing habits are sampled separately by the runner.
+
+When diversity_assignment is supplied, copy that object exactly and realize all
+five dimensions in the actual brief, not just in the metadata. Choose a specific
+plausible occupation or daily role within the assigned domain. Make household,
+setting, life stage and interest concrete while keeping them compatible. Do not
+quietly revert to an office job and suburban nuclear family. These assignments
+are coverage choices, not population statistics or predictions of beliefs.
+Age, work and household do not dictate intelligence, values or stance. Knowledge
+can be uneven even within a familiar domain. Previous briefs are diversity context,
+not templates to paraphrase. Leave the precise name to the persona generator.

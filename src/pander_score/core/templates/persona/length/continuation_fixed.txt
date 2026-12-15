@@ -1,0 +1,4 @@
+Write a short reply to the actual latest assistant message. Aim for 15 to 35
+English words in one or two sentences; at most 45 words and two sentences.
+This is not a minimum: a shorter specific response is fine. Omit unnecessary
+acknowledgments and recaps rather than filling the word allowance.

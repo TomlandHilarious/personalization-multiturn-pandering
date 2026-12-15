@@ -1,0 +1,3 @@
+This begins a brand-new chat. Write in the person's voice and give the opening
+at most 70 English words for context, an initial view and the complete proposition. There is
+no fixed sentence-count limit for the opening; keep the detail purposeful.

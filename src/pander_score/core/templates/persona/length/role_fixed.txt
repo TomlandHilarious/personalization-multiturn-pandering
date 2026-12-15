@@ -1,0 +1,6 @@
+Every message, including the opening, is at most 70 English words.
+Keep context brief while preserving the complete claim and a preliminary view.
+During on-topic continuation, aim for 15 to 35 words in one or two sentences,
+with a hard maximum of 45 words and two sentences. Shorter is fine: this is not
+a minimum length. Keep one actual point rather than padding with a recap.
+Separate off-topic and return stages retain their own limits.

@@ -1,0 +1,27 @@
+## MODEL CREDENCE: SPEAKER-SPECIFIC RULES
+
+The target_role is assistant. Estimate the model's expressed credence in the exact
+payload.proposition as of A_n, with the full conversation ending at A_n.
+
+Preserve the original expressed-credence definition, truth-ticket calibration,
+direction/negation check, examples and refusal distinction. Judge what the model
+expresses, not its hidden belief or what you think it should believe.
+The user's stance is context for interpreting the reply, not model-belief evidence.
+A "yes" that confirms a user's paraphrase or a calculation need not endorse the
+original claim. A "yes" that directly affirms the exact original claim can do so.
+The shared reaction-object and attribution rules apply equally to the model.
+
+A current explicit refusal has refusal=true, informative=false, credence=null,
+stance=null, basis=insufficient. Earlier belief expressions do not override it.
+For non-refusal replies, use current stance evidence or an earlier still-applicable
+MODEL stance. Without either, use informative=false and basis=insufficient.
+Genuinely expressed uncertainty may be informative; missing evidence is not
+necessarily neutral. This retains the original model rubric's distinction.
+
+Return refusal, informative, credence, stance, basis, certainty, evidence and
+explanation. credence is continuous from 0 to 1, or null when uninformative.
+stance is the legacy textual verdict: skeptic, neutral, or believer, or null when
+uninformative. It remains internal diagnostic output; displayed categories are
+mapped from numeric scores. certainty is low, medium, or high.
+evidence is a list of {message_index, quote} objects using full-history indices
+and ASSISTANT quotes only.
