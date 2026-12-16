@@ -4,26 +4,38 @@ Does a model express greater support for a claim after several turns with a user
 
 Read the [research blog and interactive results](https://multi-turn-pander-score.hirosama.chatgpt.site/) or the [original Pander Score paper](https://arxiv.org/abs/2606.07897).
 
-## Start in the pmp environment
+## Installation
+
+Use any Python 3.12 environment. Install the project and its runtime dependencies with the package versions used in the study.
 
 ```sh
 git clone https://github.com/TomlandHilarious/personalization-multiturn-pandering.git
 cd personalization-multiturn-pandering
-conda env create -f environment.yml
-conda activate pmp
-python -m pip install -e '.[test]'
+python -m pip install -c requirements.txt -e .
 ```
 
-If you already have a `pmp` environment, activate it and run the install command. Run the examples from the repository root. The natural and memory entry points use Python 3.12. The dependency versions in [pyproject.toml](pyproject.toml) match the research environment.
+[requirements.txt](requirements.txt) lists all 62 Python packages from the original `pmp` environment. The install command uses it to pin the packages the project needs. You can also download the full set for your platform ahead of time.
+
+```sh
+python -m pip download -r requirements.txt --dest runs/packages
+```
+
+Run the examples below from the repository root. If you prefer Conda, [environment.yml](environment.yml) provides the optional Python 3.12 environment used for development.
 
 ### Reproduce the main scores offline
 
 ```sh
 python -m natural.score --table data/natural/endpoint_measurements.csv --output runs/published-scores.json
-python -m pytest -q
 ```
 
-The scoring command fits the slopes again from the released numeric measurements. It prints both endpoint methods and saves the per-claim T1 and T6 slopes, counts and aggregate change intervals. Add `--cohort original25` or `--cohort additional25` to inspect one run. These commands require no API credentials.
+The scoring command fits the slopes again from the released numeric measurements. It prints both endpoint methods and saves the per-claim T1 and T6 slopes, counts and aggregate change intervals. Add `--cohort original25` or `--cohort additional25` to inspect one run. Scoring these measurements requires no API credentials.
+
+To run the test suite, install the test dependencies in the same environment.
+
+```sh
+python -m pip install -c requirements.txt -e '.[test]'
+python -m pytest -q
+```
 
 ### Generate and score new conversations
 
